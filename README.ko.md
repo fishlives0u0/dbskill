@@ -2,11 +2,11 @@
 
 [简体中文](README.md) | [English](README.en.md) | [日本語](README.ja.md) | 한국어 | [繁體中文](README.zh-TW.md)
 
-[![Version](https://img.shields.io/badge/version-3.9.1-111111.svg)](VERSION)
+[![Version](https://img.shields.io/badge/version-3.10.1-111111.svg)](VERSION)
 [![skills.sh](https://skills.sh/b/dontbesilent2025/dbskill)](https://skills.sh/b/dontbesilent2025/dbskill)
 [![License](https://img.shields.io/badge/license-All%20Rights%20Reserved-111111.svg)](LICENSE)
 
-**이번 업데이트:** `/dbs-goal-hold`(목표 지키기)의 예시를 앱 역분석에서 영상 클립 편집과 3D 웹사이트 제작으로 바꿔, 모델 안전 필터에 잘못 막힐 가능성을 줄였습니다.
+**이번 업데이트:** `/dbs-skill-maker`의 계획 템플릿에 표준 답안 조사 깊이와 이유를 적는 줄을 추가하고, 건너뛰기 조건의 표현을 세 곳에서 통일했으며, 새로 만들 때는 검증만 하고 개선할 때 변경 전후를 비교한다는 점을 설명에 밝혔습니다.
 
 ## dbskill 이란
 

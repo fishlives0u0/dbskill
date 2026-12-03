@@ -2,11 +2,11 @@
 
 [简体中文](README.md) | [English](README.en.md) | [日本語](README.ja.md) | [한국어](README.ko.md) | 繁體中文
 
-[![Version](https://img.shields.io/badge/version-3.9.1-111111.svg)](VERSION)
+[![Version](https://img.shields.io/badge/version-3.10.1-111111.svg)](VERSION)
 [![skills.sh](https://skills.sh/b/dontbesilent2025/dbskill)](https://skills.sh/b/dontbesilent2025/dbskill)
 [![License](https://img.shields.io/badge/license-All%20Rights%20Reserved-111111.svg)](LICENSE)
 
-**本次更新：** 「守住目標」的示例換成剪切片和做 3D 網站，不再用逆向 App 舉例，減少被模型安全機制誤攔的可能。
+**本次更新：** 「Skill 製作與改進」的方案範本補上標準答案深度和理由一欄，跳過條件三處寫法統一，簡介寫清新建時只做驗證、改進時才對比前後。
 
 ## dbskill 是什麼
 
