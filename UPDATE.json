@@ -1,5 +1,5 @@
 {
-  "version": "3.10.1",
-  "notice": "「Skill 制作与改进」的方案模板补上标准答案深度和理由一栏，跳过条件三处写法统一，简介写清新建时只做验证、改进时才对比前后。",
+  "version": "4.0.0",
+  "notice": "新增「团队共享盘」：分轮问清团队的信息来源，过滤后汇进共享文件夹并带全队待办，替代原「协作任务派发」",
   "details_url": "https://github.com/dontbesilent2025/dbskill/commits/main"
 }
