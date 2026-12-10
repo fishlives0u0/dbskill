@@ -1,5 +1,5 @@
 {
-  "version": "4.1.0",
-  "notice": "提取自己的抖音作品时，本机已登录抖音官方 CLI 就免费拿到文字稿和赞评藏转，别人的作品自动改走付费接口。",
+  "version": "4.2.0",
+  "notice": "标准答案的资料来源逐条标明已读原文还是只看了搜索摘要，结论依赖的事实要读过原文才算核实",
   "details_url": "https://github.com/dontbesilent2025/dbskill/commits/main"
 }
