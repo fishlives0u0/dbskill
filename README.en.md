@@ -2,15 +2,15 @@
 
 [简体中文](README.md) | English | [日本語](README.ja.md) | [한국어](README.ko.md) | [繁體中文](README.zh-TW.md)
 
-[![Version](https://img.shields.io/badge/version-4.2.0-111111.svg)](VERSION)
+[![Version](https://img.shields.io/badge/version-4.5.0-111111.svg)](VERSION)
 [![skills.sh](https://skills.sh/b/dontbesilent2025/dbskill)](https://skills.sh/b/dontbesilent2025/dbskill)
 [![License](https://img.shields.io/badge/license-All%20Rights%20Reserved-111111.svg)](LICENSE)
 
-**This update:** New `/dbs-team-drive` (team shared drive): it asks about your team members and information sources step by step, filters work content into one shared folder, pulls Feishu content for teammates who only use Feishu, and adds a team-wide to-do list. `/dbs-human-dispatch` has been retired; updating removes its old entry.
+**This update:** `/dbs-computer-use` no longer switches to the ego browser on its own. When you name Dia, Arc, or another browser, the Agent works directly in that browser and keeps your existing logins; if a formatted paste is needed, it asks you once before bringing the window to the front.
 
 ## What dbskill is
 
-dbskill is a Chinese AI Skills toolkit made by dontbesilent, with 38 Skills. After you install it in Doubao, WorkBuddy, Claude Code, Codex, or another Agent that supports Skills, you can use it directly in the conversation.
+dbskill is a Chinese AI Skills toolkit made by dontbesilent, with 39 Skills. After you install it in Doubao, WorkBuddy, Claude Code, Codex, or another Agent that supports Skills, you can use it directly in the conversation.
 
 A Skill is a working method written for an Agent. With dbskill installed, you can ask your Agent to:
 
@@ -149,6 +149,7 @@ When a text sounds "too AI", first decide who will read it, then pick the Skill:
 | --- | --- |
 | [`/dbs-video-extract`](skills/dbs-video-extract/SKILL.md) | Gets post data and speech transcripts from platform links; your own Douyin posts can be extracted free with the official Douyin CLI; others require external service credentials |
 | [`/dbs-video-navigation`](skills/dbs-video-navigation/SKILL.md) | Splits a local video into chapters and creates a navigation bar you can import into a video editor |
+| [`/dbs-video-info-overlay`](skills/dbs-video-info-overlay/SKILL.md) | Finds information a talking-head video doesn't say, animates it at the top of the frame, and exports a transparent overlay for your video editor (macOS only) |
 
 ### Action, learning, and decisions
 

@@ -2,15 +2,15 @@
 
 [简体中文](README.md) | [English](README.en.md) | 日本語 | [한국어](README.ko.md) | [繁體中文](README.zh-TW.md)
 
-[![Version](https://img.shields.io/badge/version-4.2.0-111111.svg)](VERSION)
+[![Version](https://img.shields.io/badge/version-4.5.0-111111.svg)](VERSION)
 [![skills.sh](https://skills.sh/b/dontbesilent2025/dbskill)](https://skills.sh/b/dontbesilent2025/dbskill)
 [![License](https://img.shields.io/badge/license-All%20Rights%20Reserved-111111.svg)](LICENSE)
 
-**今回の更新：** `/dbs-team-drive`（チーム共有ドライブ）を追加しました。メンバーと情報源を順に確認し、業務内容だけを一つの共有フォルダに集め、Feishu だけを使うメンバーの内容は常時稼働の PC が定期的に取り込み、チーム共通の ToDo も用意します。`/dbs-human-dispatch` は廃止し、更新時に古い入口を削除します。
+**今回の更新：** `/dbs-computer-use` が ego ブラウザに自動で切り替えなくなりました。Dia や Arc などを指定すると、Agent はそのブラウザで直接操作し、既存のログイン状態をそのまま使います。書式付きの貼り付けが必要なときは、前面に切り替えてよいか一度だけ確認します。
 
 ## dbskill とは
 
-dbskill は dontbesilent が作成した中国語の AI Skills ツールキットで、38 個の Skill を含みます。豆包、WorkBuddy、Claude Code、Codex など Skills に対応する Agent にインストールすると、会話の中でそのまま使えます。
+dbskill は dontbesilent が作成した中国語の AI Skills ツールキットで、39 個の Skill を含みます。豆包、WorkBuddy、Claude Code、Codex など Skills に対応する Agent にインストールすると、会話の中でそのまま使えます。
 
 Skill は、Agent に渡す作業の進め方です。dbskill をインストールすると、Agent に次のことを任せられます。
 
@@ -149,6 +149,7 @@ python3 /tmp/dbskill/tools/grok/install.py --coach startup
 | --- | --- |
 | [`/dbs-video-extract`](skills/dbs-video-extract/SKILL.md) | プラットフォームのリンクから作品データと音声の文字起こしを取得する。自分の Douyin 作品は公式 Douyin CLI で無料取得でき、それ以外は外部サービスの認証情報が必要 |
 | [`/dbs-video-navigation`](skills/dbs-video-navigation/SKILL.md) | ローカル動画をチャプターに分け、編集ソフトに読み込めるナビゲーションバーを作る |
+| [`/dbs-video-info-overlay`](skills/dbs-video-info-overlay/SKILL.md) | トーク動画で語られていない情報を見つけ、画面上部の情報アニメーションにして、編集ソフトに重ねられる透過動画を書き出す（macOS のみ） |
 
 ### 行動、学習、意思決定
 
