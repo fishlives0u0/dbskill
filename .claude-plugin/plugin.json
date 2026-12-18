@@ -43,6 +43,7 @@
     "./skills/dbs-script-flow",
     "./skills/dbs-sync-to-dondon",
     "./skills/dbs-computer-use",
+    "./skills/dbs-speed-up",
     "./skills/dbs-convert"
   ]
 }
